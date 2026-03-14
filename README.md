@@ -1,33 +1,38 @@
-# 🏥 HealthGuard - Wellness & Preventive Care Portal
+# 🏥 HealthGuard — Wellness & Preventive Care Portal
 
-## 🚀 Milestone 2 Status
-- [x] Authentication (JWT)
-- [x] Patient Dashboard & Goals
-- [x] Provider Dashboard & Compliance
-- [x] Profile Management
-- [x] Audit Logging (HIPAA Basic)
-- [x] CI/CD Pipeline
+## 🏆 HCL Tech Hackathon 2025 - MVP Submission
+**Team:** Full Stack Python Developers  
+**Sprint:** 2 (Refinement & Deployment)  
+**Status:** ✅ Complete
+
+## 🚀 Features Implemented
+1. **Secure Authentication:** JWT-based, Password Strength Validation, Role-Based Access (Patient/Provider).
+2. **Patient Dashboard:** Wellness Goals, Preventive Reminders, Health Tips.
+3. **Provider Dashboard:** Patient Compliance Overview, Audit Logs.
+4. **Profile Management:** Edit Allergies, Medications, Personal Info.
+5. **Security:** HIPAA-compliant Audit Logging, CORS, Input Validation.
+6. **CI/CD:** GitHub Actions for Automated Testing & Build.
 
 ## 🛠 Tech Stack
-- **Frontend:** React + Vite
-- **Backend:** FastAPI (Python)
-- **Database:** MongoDB Atlas
-- **Auth:** JWT (JSON Web Tokens)
-- **DevOps:** Docker, GitHub Actions
+- **Frontend:** React.js (Vite), CSS Modules, Axios
+- **Backend:** Python FastAPI, Uvicorn, Gunicorn
+- **Database:** MongoDB Atlas (NoSQL)
+- **Auth:** JWT (Python-Jose)
+- **Testing:** Pytest, React Testing Library
+- **Deployment:** Vercel (Frontend), Render (Backend)
 
-## 🏃 Quick Start
-1. **Clone Repo**
-2. **Setup Env:** Copy `.env.example` to `.env` and fill MongoDB URL.
-3. **Run Docker:** `docker-compose up --build`
-4. **Access:**
-   - Frontend: `http://localhost:5173`
-   - API Docs: `http://localhost:8000/docs`
+## 🏃 Local Setup (No Docker)
 
-## 🧪 Testing
-- Backend: `cd backend && pytest`
-- Frontend: `cd frontend && npm test`
+### Prerequisites
+- Python 3.9+
+- Node.js 18+
+- MongoDB Atlas URI
 
-## 🔒 Security Features
-- Password Hashing (Bcrypt)
-- JWT Role-Based Access Control
-- Audit Logs for Data Access
+### 1. Backend Setup
+```bash
+cd backend
+python -m venv venv
+source venv/bin/activate  # Windows: venv\Scripts\activate
+pip install -r requirements.txt
+# Create .env file with MONGODB_URL and JWT_SECRET
+uvicorn app.main:app --reload
